@@ -1,0 +1,37 @@
+body {
+  font-family: Arial, sans-serif;
+  background: #00061d;
+  margin: 0;
+  padding: 20px;
+}
+
+.user-card {
+  background: #152e6c;
+  padding: 15px;
+  margin: 10px auto;
+  width: 400px;
+  border-radius: 10px;
+  box-shadow: 0 0 5px rgba(0,0,0,0.1);
+}
+
+button {
+  margin-top: 10px;
+  padding: 6px 12px;
+  border: none;
+  background: #007bff;
+  color: white;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.post-list {
+  margin-top: 10px;
+  text-align: left;
+}
+
+.post-item {
+  background: #6246a6;
+  margin: 8px 0;
+  padding: 10px;
+  border-radius: 5px;
+}
